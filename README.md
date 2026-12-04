@@ -17,11 +17,18 @@ Static responsive bilingual (English/Russian) brand website.
 - Brand origin: India; established 2019
 - Export markets stated: Russia and CIS countries
 
+## Hosting
+- GitHub repository: `ayurvedoushadhadhara-crypto/nymphaura-official-website`
+- Cloudflare Pages project: `nymphaura`
+- Production branch: `main`
+- Preview hostname: `nymphaura.pages.dev`
+- Custom domains: `nymphaura.com` and `www.nymphaura.com`
+
 ## Before public launch
 1. Replace `BUSINESS_EMAIL_TO_BE_ADDED` in `script.js` with the approved business enquiry email, or connect a form backend.
 2. Add verified product photos, product names, sizes, ingredients and claims.
 3. Add approved business contact details, social links and legal/privacy pages.
 4. Confirm trademark wording and applicable registration jurisdiction.
-5. Connect hosting and `nymphaura.com` DNS; enable HTTPS.
+5. Verify the first Cloudflare Pages deployment, custom-domain status and HTTPS.
 
 No product claims, certifications, company address, contact details or registration numbers have been invented.
