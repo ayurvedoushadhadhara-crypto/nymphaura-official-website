@@ -17,3 +17,9 @@
 .hero{background:radial-gradient(ellipse at 75% 44%,#eee5d2 0%,#f6f0e5 46%,#fbf8f1 82%)}
 @media(max-width:900px){.hero-art:before{width:min(76vw,540px)}.hero-art:after{width:min(70vw,490px)}.logo-stage{width:min(370px,78%)}}
 @media(max-width:680px){.hero-art{min-height:410px}.hero-art:before{width:100%;max-width:390px}.hero-art:after{width:88%;max-width:350px}.logo-stage{width:min(310px,76%);padding:8px}.art-orbit{width:88%;max-width:340px}.orbit-two{width:100%;max-width:385px}.leaf-a{right:1%;top:10%;font-size:34px}.leaf-b{left:0;bottom:14%;font-size:48px}.art-caption{left:3%;right:3%;font-size:7px;letter-spacing:.13em}}
+
+
+/* Ornate NYMPHAURA wordmark — responsive transparent artwork */
+.brand .brand-wordmark{display:block;width:205px;height:auto;max-height:58px;object-fit:contain;border-radius:0;mix-blend-mode:normal}
+.footer-brand .footer-wordmark{display:block;width:225px;height:auto;max-height:64px;object-fit:contain;border-radius:0;mix-blend-mode:normal}
+@media(max-width:680px){.brand .brand-wordmark{width:158px;max-height:46px}.footer-brand .footer-wordmark{width:205px;max-height:58px}}
