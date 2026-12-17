@@ -23,3 +23,13 @@
 .brand .brand-wordmark{display:block;width:205px;height:auto;max-height:58px;object-fit:contain;border-radius:0;mix-blend-mode:normal}
 .footer-brand .footer-wordmark{display:block;width:225px;height:auto;max-height:64px;object-fit:contain;border-radius:0;mix-blend-mode:normal}
 @media(max-width:680px){.brand .brand-wordmark{width:158px;max-height:46px}.footer-brand .footer-wordmark{width:205px;max-height:58px}}
+
+
+/* Editorial category separators for the NYMPHAURA cosmetics catalogue */
+.catalog-category{margin-top:52px}
+.catalog-category+.catalog-category{padding-top:38px;border-top:1px solid rgba(173,146,99,.28)}
+.category-heading{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:22px}
+.category-heading h3{font:400 clamp(27px,3vw,36px)/1.1 var(--serif);color:var(--brown);margin:0}
+.category-heading p{font-size:11px;line-height:1.7;color:var(--muted);margin:0;max-width:330px;text-align:right}
+.catalog-category .product-grid{row-gap:22px}
+@media(max-width:600px){.catalog-category{margin-top:38px}.category-heading{display:block}.category-heading p{text-align:left;margin-top:8px}.catalog-category+.catalog-category{padding-top:28px}}
