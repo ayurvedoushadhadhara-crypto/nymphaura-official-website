@@ -190,3 +190,18 @@
 /* NYMPHAURA editorial journal */
 .journal{background:#f1eee4}.journal-feature{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,64px);align-items:center;background:#fbf8f1;padding:clamp(18px,3vw,34px);border:1px solid rgba(197,164,109,.28)}.journal-image{display:block;overflow:hidden;background:#e9dfcc}.journal-image img{width:100%;height:100%;max-height:390px;object-fit:cover;display:block;transition:transform .5s}.journal-image:hover img{transform:scale(1.025)}.journal-copy h3{font:400 clamp(28px,3.2vw,42px)/1.15 var(--serif);color:var(--brown);margin:16px 0}.journal-copy p:not(.eyebrow){color:var(--muted);line-height:1.9}.journal-copy .under-link{display:inline-block;margin-top:12px}
 @media(max-width:680px){.journal-feature{grid-template-columns:1fr;gap:20px}.journal-image img{max-height:270px}.journal-copy h3{font-size:30px}}
+
+
+/* Three-article editorial journal cards */
+.journal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.journal-card{min-width:0;background:#fbf8f1;border:1px solid rgba(197,164,109,.32);box-shadow:0 12px 30px rgba(66,50,28,.055);display:flex;flex-direction:column;overflow:hidden}
+.journal-card .journal-image{aspect-ratio:1.48;min-height:0}
+.journal-card .journal-image img{width:100%;height:100%;max-height:none;aspect-ratio:1.48;object-fit:cover}
+.journal-card-copy{padding:23px 23px 26px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.journal-card-copy .eyebrow{font-size:8px;letter-spacing:.17em;margin-bottom:5px}
+.journal-card-copy h3{font:400 clamp(23px,2vw,29px)/1.15 var(--serif);color:var(--brown);margin:10px 0 13px}
+.journal-card-copy p:not(.eyebrow){font-size:12px;color:var(--muted);line-height:1.8;margin-bottom:17px}
+.journal-card-copy .under-link{margin-top:auto;font-size:10px}
+.journal-featured{border-color:rgba(197,164,109,.65);box-shadow:0 16px 36px rgba(66,50,28,.09)}
+@media(max-width:900px){.journal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.journal-featured{grid-column:1/-1}.journal-featured .journal-image{aspect-ratio:2.05}.journal-featured .journal-image img{aspect-ratio:2.05}}
+@media(max-width:580px){.journal-grid{grid-template-columns:1fr;gap:18px}.journal-featured{grid-column:auto}.journal-featured .journal-image,.journal-featured .journal-image img{aspect-ratio:1.42}.journal-card-copy{padding:20px}.journal-card-copy h3{font-size:27px}}
